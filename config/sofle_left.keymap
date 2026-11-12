@@ -458,14 +458,6 @@
 
         // Nav layer: Hold (interrupted) = RALT, Tap = cancel auto-layer
 
-        ralt_nav_off: ralt_nav_off {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "tap-unless-interrupted";
-            tapping-term-ms = <200>;
-            bindings = <&kp>, <&kp>;
-        };
-
         mtp: mod_tap_preferred {
             compatible = "zmk,behavior-hold-tap";
             label = "MOD_TAP_PREFERRED";
@@ -683,11 +675,11 @@
         nav_layer {
             display-name = "nav";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                    &trans     &trans                       &trans       &trans          &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                    &kp PG_UP  &kp HOME                     &kp UP       &kp END         &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                    &kp PG_DN  &kp LEFT                     &kp DOWN     &kp RIGHT       &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans     &kp LS(INS)                  &kp LC(INS)  &kp LS(DELETE)  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans    &trans  &trans     &ralt_nav_off RALT K_CANCEL  &trans       &trans
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans     &trans       &trans       &trans          &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                    &kp PG_UP  &kp HOME     &kp UP       &kp END         &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                    &kp PG_DN  &kp LEFT     &kp DOWN     &kp RIGHT       &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans     &kp LS(INS)  &kp LC(INS)  &kp LS(DELETE)  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans    &trans  &trans     &trans       &trans       &trans
             >;
         };
     };
