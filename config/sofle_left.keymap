@@ -450,8 +450,9 @@
         ralt_nav: ralt_nav_word {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "tap-unless-interrupted";
+            flavor = "hold-preferred";
             tapping-term-ms = <200>;
+            retro-tap;
             bindings = <&kp>, <&nav_word>;
         };
 
