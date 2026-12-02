@@ -55,7 +55,13 @@
             require-prior-idle-ms = <200>;
         };
 
-        nav_word {
+        nav_word2 {
+            bindings = <&nav_word 5>;
+            key-positions = <31 32>;
+            require-prior-idle-ms = <200>;
+        };
+
+        nav_word3 {
             bindings = <&nav_word 5>;
             key-positions = <31 32 33>;
             require-prior-idle-ms = <200>;
